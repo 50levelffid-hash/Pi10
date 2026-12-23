@@ -1,31 +1,25 @@
 {
-  "name": "otp-bombing-api-server",
+  "name": "otp-bomber-admin",
   "version": "1.0.0",
-  "description": "OTP Bombing API Server - Merged ALL APIs with /stats endpoint",
+  "description": "Multi-number OTP bomber with admin panel and queue system",
   "main": "api_server.js",
   "scripts": {
     "start": "node api_server.js",
-    "dev": "nodemon api_server.js"
-  },
-  "keywords": [
-    "api",
-    "otp",
-    "bombing",
-    "sms",
-    "whatsapp",
-    "call"
-  ],
-  "author": "",
-  "license": "MIT",
-  "dependencies": {
-    "axios": "^1.6.7",
-    "cors": "^2.8.5",
-    "express": "^4.18.2"
-  },
-  "devDependencies": {
-    "nodemon": "^3.0.3"
+    "dev": "node api_server.js"
   },
   "engines": {
     "node": ">=18.0.0"
-  }
+  },
+  "dependencies": {
+    "axios": "^1.7.7",
+    "cors": "^2.8.5",
+    "express": "^4.21.1"
+  },
+  "keywords": [
+    "otp",
+    "bomber",
+    "admin",
+    "queue"
+  ],
+  "license": "MIT"
 }
